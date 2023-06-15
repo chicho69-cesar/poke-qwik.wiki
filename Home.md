@@ -1,1 +1,1 @@
-Welcome to the poke-qwik wiki!
+# PokeQwik, un pokedex hecho con amor y Qwik!!!
